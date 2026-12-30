@@ -112,7 +112,7 @@ catalog:
   acorn-walk: '^8.3.4'
   prettier: '^3.6.2'
   deepmerge: '^4.3.1'
-  glob: '^11.1.0'
+  glob: '^14.0.6'
   magic-string: '^0.30.21'
 
   # ESLint ecosystem
@@ -150,7 +150,7 @@ catalog:
   prism-theme-vars: '^0.2.5'
   front-matter: '^4.0.2'
   '@resvg/resvg-js': '^2.6.2'
-  satori: '^0.26.0'
+  satori: '^0.33.5'
 
   # Other dependencies
   '@lerna-lite/cli': '^4.9.3'
